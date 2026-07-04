@@ -203,4 +203,3 @@ docker rm -f juice-shop
 
 This lab is based on OWASP Juice Shop, licensed under Creative Commons
 Attribution-NonCommercial-NoDerivatives 4.0 International License.
-```
